@@ -1,0 +1,88 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!1 &8476733950686767813
+GameObject:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  serializedVersion: 6
+  m_Component:
+  - component: {fileID: 8476733950686767819}
+  - component: {fileID: 8476733950686767818}
+  m_Layer: 0
+  m_Name: ObjectPooler
+  m_TagString: Untagged
+  m_Icon: {fileID: 0}
+  m_NavMeshLayer: 0
+  m_StaticEditorFlags: 0
+  m_IsActive: 1
+--- !u!4 &8476733950686767819
+Transform:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 8476733950686767813}
+  m_LocalRotation: {x: 0, y: 0, z: 0, w: 1}
+  m_LocalPosition: {x: 0, y: 0, z: 0}
+  m_LocalScale: {x: 1, y: 1, z: 1}
+  m_Children: []
+  m_Father: {fileID: 0}
+  m_RootOrder: 0
+  m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
+--- !u!114 &8476733950686767818
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 8476733950686767813}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: d99855398278dac429252e68ba9288cf, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: 
+  pools:
+  - tag: keyCollectedParticle
+    size: 5
+    prefab: {fileID: 3159163785017295528, guid: d975fbc25d436154c842b9e33746b782, type: 3}
+    parent: {fileID: 0}
+    worldPositionStays: 0
+    shouldExpand: 0
+  - tag: starSlotImage
+    size: 30
+    prefab: {fileID: 8620271811139633468, guid: 7db9a64a17b68524a96fd58edbef66f5, type: 3}
+    parent: {fileID: 0}
+    worldPositionStays: 0
+    shouldExpand: 0
+  - tag: starImage
+    size: 10
+    prefab: {fileID: 3428268217081256645, guid: 096a055755a3b7a41a6c8910e91a74d6, type: 3}
+    parent: {fileID: 0}
+    worldPositionStays: 0
+    shouldExpand: 0
+  - tag: starPoof
+    size: 5
+    prefab: {fileID: 5735134908877568479, guid: ecf1205e9da0b8f428b2c8e1c52e1bb5, type: 3}
+    parent: {fileID: 0}
+    worldPositionStays: 0
+    shouldExpand: 0
+  - tag: smokePuffParticle
+    size: 5
+    prefab: {fileID: 1542946921735219374, guid: b0f4ca505645f9e41ad71f8b13f65d23, type: 3}
+    parent: {fileID: 0}
+    worldPositionStays: 0
+    shouldExpand: 0
+  - tag: spear
+    size: 100
+    prefab: {fileID: 8145547423339321658, guid: 375231d4f6a89704ebd01d6dd7981845, type: 3}
+    parent: {fileID: 0}
+    worldPositionStays: 0
+    shouldExpand: 0
+  - tag: bloodParticle
+    size: 5
+    prefab: {fileID: 8476243184266651778, guid: bf06b194045b9d548af86f548515532b, type: 3}
+    parent: {fileID: 0}
+    worldPositionStays: 0
+    shouldExpand: 0

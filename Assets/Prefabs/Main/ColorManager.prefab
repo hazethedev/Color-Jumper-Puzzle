@@ -1,0 +1,65 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!1 &1737479652487957778
+GameObject:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  serializedVersion: 6
+  m_Component:
+  - component: {fileID: 1737479652487957788}
+  - component: {fileID: 1737479652487957789}
+  m_Layer: 0
+  m_Name: ColorManager
+  m_TagString: Untagged
+  m_Icon: {fileID: 0}
+  m_NavMeshLayer: 0
+  m_StaticEditorFlags: 0
+  m_IsActive: 1
+--- !u!4 &1737479652487957788
+Transform:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1737479652487957778}
+  m_LocalRotation: {x: 0, y: 0, z: 0, w: 1}
+  m_LocalPosition: {x: 2.867361, y: 14.326632, z: -5.5554447}
+  m_LocalScale: {x: 1, y: 1, z: 1}
+  m_Children: []
+  m_Father: {fileID: 0}
+  m_RootOrder: 0
+  m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
+--- !u!114 &1737479652487957789
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1737479652487957778}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 4ec15a850d04a354abeffcae74138c2f, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: 
+  inactiveColor: 9
+  materials:
+  - tag: Red
+    material: {fileID: 2100000, guid: 572bc92002ac63343acf5e6f01adfeb1, type: 2}
+  - tag: Pink
+    material: {fileID: 2100000, guid: 3d631f29819d6eb48afa1cd5dec7663b, type: 2}
+  - tag: Blue
+    material: {fileID: 2100000, guid: 6b15f04e12186e042ad8e26957fcc2ae, type: 2}
+  - tag: Orange
+    material: {fileID: 2100000, guid: a6ca53d7bf7bfd84e892fefaf52c4d93, type: 2}
+  - tag: Green
+    material: {fileID: 2100000, guid: da2a1f2481844b040b8a179fe1dc5acf, type: 2}
+  - tag: Turq
+    material: {fileID: 2100000, guid: a4e7eb1a1b5a05a47b534c0a0b3c66ef, type: 2}
+  - tag: Yellow
+    material: {fileID: 2100000, guid: ebffaa244cf43234aadc348e465c0475, type: 2}
+  - tag: Purple
+    material: {fileID: 2100000, guid: 9a8f060a83ed6204cbf70200b708be9d, type: 2}
+  - tag: Grey
+    material: {fileID: 2100000, guid: d7e251f9ba5c4b94c95fe533d5a9bdf3, type: 2}

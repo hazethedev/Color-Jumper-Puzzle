@@ -1,0 +1,16 @@
+fileFormatVersion: 2
+guid: 83a3df6bcbed9b749a4726b0db8830dc
+MonoImporter:
+  externalObjects: {}
+  serializedVersion: 2
+  defaultReferences:
+  - panel: {instanceID: 0}
+  - sliceMask: {instanceID: 0}
+  - circleMask: {instanceID: 0}
+  - masked: {instanceID: 0}
+  - _inGameEventChannel: {fileID: 11400000, guid: 2db6d09eb75cd9140acbf9767ff045ba, type: 2}
+  executionOrder: 0
+  icon: {instanceID: 0}
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 
